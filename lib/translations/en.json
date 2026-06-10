@@ -1,0 +1,90 @@
+{
+  "home": {
+    "heroTitle": "Building the Future of Real Estate & Construction",
+    "heroDesc": "We deliver luxury residential, commercial, hospitality, and infrastructure projects across multiple regions.",
+    "cta1": "View Projects",
+    "cta2": "Contact Us",
+    "sectionTitle": "Who We Are",
+    "sectionDesc": "A leading real estate and construction group delivering high-quality developments, investment opportunities, and property solutions.",
+    "servicesTitle": "Our Core Businesses",
+    "services": [
+      "Real Estate Development",
+      "Civil Construction",
+      "Property Leasing & Management",
+      "Off-Plan Investment Projects"
+    ],
+    "stats": [
+  {
+    "number": "20+",
+    "title": "Years Experience"
+  },
+  {
+    "number": "150+",
+    "title": "Projects Delivered"
+  },
+  {
+    "number": "5000+",
+    "title": "Happy Clients"
+  },
+  {
+    "number": "10+",
+    "title": "Locations"
+  }
+]
+  },
+
+  "projects": {
+    "title": "Our Projects",
+    "desc": "Explore our portfolio of residential, commercial, hospitality, and infrastructure developments.",
+    "items": [
+      "Luxury Residential Communities",
+      "Commercial Office Towers",
+      "Hotels & Hospitality Projects",
+      "Infrastructure & Civil Works"
+    ]
+  },
+
+  "offplan": {
+    "title": "Off-Plan Investment Opportunities",
+    "desc": "Secure high-return real estate investments with flexible payment plans and prime locations.",
+    "points": [
+      "Flexible Payment Plans",
+      "High ROI Opportunities",
+      "Prime Strategic Locations",
+      "Trusted Developer Reputation"
+    ]
+  },
+
+  "approach": {
+    "title": "Our Development Approach",
+    "steps": [
+      "Planning & Feasibility Study",
+      "Architectural Design & Engineering",
+      "Construction Execution",
+      "Quality Assurance & Inspection",
+      "Final Delivery & Handover"
+    ]
+  },
+
+  "contact": {
+    "title": "Get In Touch",
+    "desc": "We are ready to assist you with your real estate, investment, and construction requirements."
+  },
+    "slider": [
+    {
+      "title": "Building Communities. Creating Value.",
+      "description": "Leading real estate, construction and hospitality developments across multiple regions.",
+      "button": "Explore Projects"
+    },
+    {
+      "title": "Luxury Hotels & Hospitality Projects",
+      "description": "Delivering exceptional experiences with world-class standards.",
+      "button": "View Portfolio"
+    },
+    {
+      "title": "Off-Plan Investment Opportunities",
+      "description": "Premium developments designed for investors and families.",
+      "button": "Learn More"
+    }
+  ]
+}
