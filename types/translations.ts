@@ -1,3 +1,5 @@
+export type Lang = "en" | "ar";
+
 export type SliderItem = {
   title: string;
   description: string;

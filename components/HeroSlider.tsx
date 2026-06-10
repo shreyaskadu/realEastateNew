@@ -1,70 +1,73 @@
 "use client";
-
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
-import "swiper/css/navigation";
-import { Navigation, Autoplay } from "swiper/modules";
+import "swiper/css/pagination";
+import type { StaticImageData } from "next/image";
+import { Pagination, Autoplay } from "swiper/modules";
 
+import img1 from "@/public/images/img4.avif";
+import img2 from "@/public/images/img5.jpg";
+import img3 from "@/public/images/img3.jpg";
 import "../styles/hero.scss";
+type ProjectItem = {
+  title: string;
+  desc: string;
+  image: StaticImageData;
+};
+type Lang = "en" | "ar";
+type ProjectData = {
+  sectionTitle: string;
+  items: ProjectItem[];
+};
+export default function HeroSlider({ lang }: { lang: Lang }) {
 
-export default function HeroSlider({ lang }: { lang: string }) {
-  const slides = [
-    {
-      en: {
-        title: "Luxury Real Estate Development",
-        desc: "Residential | Commercial | Hotels",
-      },
-      ar: {
-        title: "تطوير عقاري فاخر",
-        desc: "سكني | تجاري | فنادق",
-      },
-    },
-    {
-      en: {
-        title: "Building the Future of Construction",
-        desc: "High Quality Civil Engineering Solutions",
-      },
-      ar: {
-        title: "نبني مستقبل الإنشاءات",
-        desc: "حلول هندسية عالية الجودة",
-      },
-    },
-    {
-      en: {
-        title: "Off-Plan Investment Opportunities",
-        desc: "Safe & Profitable Real Estate Projects",
-      },
-      ar: {
-        title: "فرص استثمار على الخارطة",
-        desc: "مشاريع عقارية آمنة ومربحة",
-      },
-    },
-  ];
+const data: Record<Lang, ProjectData> = {
+  en: {
+    sectionTitle: "Featured Projects",
+    items: [
+      { title: "Luxury Villa", desc: "Modern villa...", image: img1 },
+      { title: "Beach Apartment", desc: "Near beach...", image: img2 },
+        { title: "Beach Apartment", desc: "Near beach...", image: img3 },
+    ],
+  },
+
+  ar: {
+    sectionTitle: "المشاريع المميزة",
+    items: [
+      { title: "فيلا فاخرة", desc: "فيلا حديثة...", image: img1 },
+      { title: "شقة شاطئية", desc: "قريبة من البحر...", image: img2 },
+      { title: "شقة شاطئية", desc: "قريبة من البحر...", image: img3 }
+    ],
+  },
+};
 
   return (
-    <Swiper
-      modules={[Navigation, Autoplay]}
-      navigation
-      autoplay={{ delay: 3000 }}
-      loop
-    >
-      {slides.map((slide, index) => (
-        <SwiperSlide key={index}>
-          <div className="hero-slide">
-            <h1>
-              {lang === "ar" ? slide.ar.title : slide.en.title}
-            </h1>
+    <section className="projects">
+      <h2>{data[lang].sectionTitle}</h2>
 
-            <p>
-              {lang === "ar" ? slide.ar.desc : slide.en.desc}
-            </p>
-
-            <button>
-              {lang === "ar" ? "تواصل معنا" : "Contact Us"}
-            </button>
-          </div>
-        </SwiperSlide>
-      ))}
-    </Swiper>
+      <Swiper
+        modules={[Pagination, Autoplay]}
+        spaceBetween={20}
+        slidesPerView={1}
+        pagination={{ clickable: true }}
+        autoplay={{ delay: 3000 }}
+      >
+        {data[lang].items.map((item, index) => (
+          <SwiperSlide key={index}>
+            <div
+              className="slide-card"
+              style={{
+                backgroundImage: `url(${item.image.src})`,
+              }}
+            >
+              <div className="overlay">
+                <h3>{item.title}</h3>
+                <p>{item.desc}</p>
+              </div>
+            </div>
+          </SwiperSlide>
+        ))}
+      </Swiper>
+    </section>
   );
 }

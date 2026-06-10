@@ -22,27 +22,38 @@ export default function Header({ lang }: { lang: string }) {
         </h2>
 
         <nav className="nav">
-          <Link href={`/${lang}`}>Home</Link>
-          <Link href={`/${lang}/projects`}>Projects</Link>
-          <Link href={`/${lang}/offplan`}>Off-Plan</Link>
-          <Link href={`/${lang}/contact`}>Contact</Link>
+          <Link href={`/${lang}`}>
+            {lang === "ar" ? "الرئيسية" : "Home"}
+          </Link>
+
+          <Link href={`/${lang}/projects`}>
+            {lang === "ar" ? "المشاريع" : "Projects"}
+          </Link>
+
+          <Link href={`/${lang}/offplan`}>
+            {lang === "ar" ? "مشاريع قيد الإنشاء" : "Off-Plan"}
+          </Link>
+
+          <Link href={`/${lang}/contact`}>
+            {lang === "ar" ? "اتصل بنا" : "Contact"}
+          </Link>
 
           {/* Language Button */}
-          <div className="lang-switch">
-            <button
-              className={lang === "en" ? "active" : ""}
-              onClick={() => switchLang("en")}
-            >
-              EN
-            </button>
+  <div className="lang-switch">
+  <button
+    className={lang === "en" ? "active" : ""}
+    onClick={() => switchLang("en")}
+  >
+    {lang === "ar" ? "EN" : "EN"}
+  </button>
 
-            <button
-              className={lang === "ar" ? "active" : ""}
-              onClick={() => switchLang("ar")}
-            >
-              AR
-            </button>
-          </div>
+  <button
+    className={lang === "ar" ? "active" : ""}
+    onClick={() => switchLang("ar")}
+  >
+    {lang === "ar" ? "العربية" : "AR"}
+  </button>
+</div>
         </nav>
       </div>
     </header>

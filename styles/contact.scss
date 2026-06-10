@@ -1,0 +1,124 @@
+.contact-page {
+  padding: 40px;
+}
+
+.contact-hero {
+  text-align: center;
+  margin-bottom: 30px;
+
+  h1 {
+    font-size: 32px;
+  }
+
+  p {
+    color: #666;
+  }
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.info-card {
+  padding: 20px;
+  border-radius: 12px;
+  background: #f7f7f7;
+  text-align: center;
+
+  svg {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #0070f3;
+  }
+}
+
+.toggle-section {
+  margin-top: 20px;
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+
+  button {
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    background: #eee;
+    border-radius: 8px;
+
+    &.active {
+      background: #0070f3;
+      color: white;
+    }
+  }
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  input,
+  textarea {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+  }
+
+  button {
+    padding: 10px;
+    background: #0070f3;
+    color: white;
+    border: none;
+    border-radius: 8px;
+  }
+}
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25d366;
+  color: white;
+  padding: 14px;
+  border-radius: 50%;
+  font-size: 22px;
+}
+
+.faq {
+  margin-top: 10px;
+}
+
+.faq-item {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.faq-question {
+  padding: 12px;
+  background: #f7f7f7;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  font-weight: 500;
+}
+
+.faq-answer {
+  padding: 12px;
+  background: white;
+  border-top: 1px solid #eee;
+  color: #555;
+}
+.map-wrapper {
+  margin-top: 20px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}

@@ -1,10 +1,13 @@
 .section {
   padding: 80px 40px;
   text-align: center;
+  margin-bottom: 20px;
+  border: 5px solid gray;
 
   h2 {
     font-size: 32px;
     margin-bottom: 20px;
+    color: #ffff;
   }
 
   p {
@@ -41,5 +44,43 @@
   &:hover {
     transform: translateY(-5px);
     background: #d4af37;
+  }
+}
+.feature-row {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  margin-bottom: 100px;
+
+  &:nth-child(even) {
+    flex-direction: row-reverse;
+  }
+}
+
+.feature-image {
+  flex: 1;
+
+  img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+  }
+}
+
+.feature-content {
+  flex: 1;
+
+  h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #0f172a;
+  }
+
+  p {
+    color: #64748b;
+    line-height: 1.9;
+    font-size: 1.05rem;
   }
 }

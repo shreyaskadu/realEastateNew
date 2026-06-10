@@ -1,40 +1,43 @@
-.hero-slide {
-  height: 85vh;
-  background: #000;
-  color: #fff;
+.projects {
+  padding: 40px;
 
+  h2 {
+    margin-bottom: 20px;
+    font-size: 28px;
+  }
+}
+
+.slide-card {
+  height: 320px;
+  border-radius: 14px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  color: #fff;
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  align-items: center;
-
-  text-align: center;
+  justify-content: flex-end;
   padding: 20px;
+}
 
-  h1 {
-    font-size: 48px;
-    font-weight: 700;
-    margin-bottom: 20px;
-  }
+.overlay h3 {
+  margin: 0;
+  font-size: 20px;
+}
 
-  p {
-    font-size: 18px;
-    opacity: 0.7;
-    margin-bottom: 30px;
-  }
+.overlay p {
+  font-size: 14px;
+  opacity: 0.85;
+}
 
-  button {
-    padding: 12px 26px;
-    border: none;
-    cursor: pointer;
-    font-weight: 600;
-    background: #fff;
-    color: #000;
-    transition: 0.3s ease;
-
-    &:hover {
-      background: #d4af37;
-      color: #000;
-    }
-  }
+/* Swiper dots */
+.swiper-pagination-bullet {
+  background: white;
 }
